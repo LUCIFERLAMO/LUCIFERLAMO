@@ -1,27 +1,19 @@
 # Rithik Shekar C
 
-I build Python tools for Linux security and study how machine learning models detect problems in wireless networks.
+I build Python tools for Linux security and data privacy. My focus is AI security, especially how models behave under adversarial conditions.
 
-## [AerialShield AI](https://github.com/LUCIFERLAMO/AERIALSHIELD-AI)
+### Security & privacy
 
-**Can a detector spot jamming, interference, and signal blockage using only what a wireless receiver can measure?**
+[Linux Security Audit](https://github.com/LUCIFERLAMO/linux-security-audit) — Review accounts, listening ports and login failures in one terminal report.
 
-I simulated wireless links with NVIDIA Sionna and tested the detectors on 300 links. Without pilot signals, the receiver had fewer clues to distinguish a normal link from a disrupted one.
+[RedactOCR](https://github.com/LUCIFERLAMO/RedactOCR) — Mask Aadhaar and PAN numbers with OpenCV and Tesseract and export the coordinates as JSON.
 
-| Inputs available to the detector | F1 score |
-| :--- | ---: |
-| All 25 features, including 11 values known only to the simulator | 1.000 |
-| Receiver measurements with pilot signals | 0.980 |
-| Receiver measurements without pilot signals | 0.826 |
+### Machine learning & networks
 
-[Read the research report](https://github.com/LUCIFERLAMO/AERIALSHIELD-AI/blob/main/reports/research_report.md) · [Explore the code](https://github.com/LUCIFERLAMO/AERIALSHIELD-AI)
+[AerialShield AI](https://github.com/LUCIFERLAMO/AERIALSHIELD-AI) — Evaluate jamming and blockage detection across 300 simulated wireless links.
 
-## More projects
+[AI Chatbot](https://github.com/LUCIFERLAMO/AI-Chatbot) — Ask security questions in a Dockerized Streamlit app with Gemini and an offline FAQ.
 
-| Project | What it does |
-| :--- | :--- |
-| [Linux Security Audit](https://github.com/LUCIFERLAMO/linux-security-audit) | Summarizes user accounts, listening ports, and failed logins in one terminal report. |
-| [RedactOCR](https://github.com/LUCIFERLAMO/RedactOCR) | Finds and masks sensitive numbers in images using optical character recognition. |
-| [OpenEntry](https://github.com/LUCIFERLAMO/openentry) | A Chrome extension that turns a public GitHub repository into a guide for first-time contributors. |
+### Developer tools
 
-[Browse all repositories →](https://github.com/LUCIFERLAMO?tab=repositories)
+[OpenEntry](https://github.com/LUCIFERLAMO/openentry) — Find where to start contributing to a GitHub project with a Chrome extension.
